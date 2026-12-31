@@ -1,2 +1,9 @@
-# kakuresekaiichi-youtube-uploader
-世界シェア1位なのに割安な企業図鑑 アップローダー（本人のチャンネル専用）
+# 世界シェア1位なのに割安な企業図鑑 アップローダー
+
+YouTubeチャンネル「世界シェア1位なのに割安な企業図鑑」（@KakureSekaiichi）の所有者本人が、自分のチャンネルへ動画をアップロードするための個人用ツールです。
+
+- YouTube Data API v3 を使用し、所有者のMac上で動作します。
+- 認証情報（OAuth refresh token）は所有者のMacのキーチェーンにのみ保存されます。
+- 第三者のデータを収集・保存・共有することはありません。
+
+プライバシーポリシー: [PRIVACY.md](PRIVACY.md)
